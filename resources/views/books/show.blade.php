@@ -1,0 +1,8 @@
+@extends('layout')
+
+@section('content')
+    <h4>Book Details</h4>
+    <p><strong>Title:</strong> {{ $book->title }}</p>
+    <p><strong>Author:</strong> {{ $book->author }}</p>
+    <p><strong>Description:</strong> {{ $book->description }}</p>
+@endsection
